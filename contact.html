@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact – Joy In A Box</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <a href="index.html">Joy In A Box</a>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="decor.html">Décor</a>
+            <ul>
+            
+            </ul>
+        </li>
+        <li><a href="made.html">Made-To-Order</a></li>
+        <li><a href="fluff.html">Fluff &amp; Snuggles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h2>Contact Us</h2>
+    <form onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p style="margin-top: 20px; color: #888;">📍 Address: Maseru, Lesotho</p>
+</div>
+
+<footer>
+    <p>Follow us: Facebook | Instagram</p>
+    <p>Email: info@joyinabox.com</p>
+</footer>
+
+<button class="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+<button class="whatsapp-btn" onclick="window.open('https://wa.me/', '_blank')">💬 WhatsApp</button>
+
+<script>
+    function handleSubmit(e) {
+        e.preventDefault();
+        alert('Thank you! Your message has been sent. We will get back to you soon 💛');
+        e.target.reset();
+    }
+</script>
+
+</body>
+</html>
